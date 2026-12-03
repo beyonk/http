@@ -3,7 +3,6 @@
   "version": "14.2.0",
   "description": "An isomorphic http client for Svelte apps",
   "type": "module",
-  "repository": "https://github.com/beyonk/http.git",
   "files": [
     "dist"
   ],
@@ -50,5 +49,13 @@
   ],
   "author": "Antony Jones",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beyonk/http.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://npm.pkg.github.com"
+  },
   "packageManager": "pnpm@11.1.3"
 }
