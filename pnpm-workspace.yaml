@@ -3,3 +3,6 @@ allowBuilds:
   unrs-resolver: true
 onlyBuiltDependencies:
   - unrs-resolver
+
+nodeVersion: 24.22.1
+engineStrict: true
