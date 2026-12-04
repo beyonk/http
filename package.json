@@ -54,8 +54,7 @@
     "url": "git+https://github.com/beyonk/http.git"
   },
   "publishConfig": {
-    "access": "public",
-    "registry": "https://registry.npmjs.org"
+    "access": "public"
   },
   "packageManager": "pnpm@11.1.3"
 }
