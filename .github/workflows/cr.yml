@@ -1,6 +1,6 @@
 name: Continuous Releases
 
-on: [push, pull_request]
+on: push
 
 jobs:
   publish:
